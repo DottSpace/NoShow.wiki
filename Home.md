@@ -2,4 +2,4 @@
 
 Instruzioni = https://github.com/DottSpace/NoShow/wiki/Istruzioni
 
-Aggiornamenti = https://github.com/DottSpace/NoShow.wiki.git
+Aggiornamenti = https://github.com/DottSpace/NoShow/wiki/NoShow-Updates
