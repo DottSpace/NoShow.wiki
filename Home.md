@@ -6,7 +6,7 @@
 [informazoni per gli Aggiornamenti](https://github.com/DottSpace/NoShow/wiki/NoShow-Updates)
 
 
-[Sito Ufficiale](https://sites.google.com/view/noshow-officialsite)
+[Sito Ufficiale](http://noshow.ooguy.com/)
 
 
 
